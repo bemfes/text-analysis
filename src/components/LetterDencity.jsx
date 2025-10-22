@@ -11,7 +11,6 @@ function LetterDencity() {
     })
   })
   const sorted = [...arr].sort((a, b) => b.length - a.length)
-
   return <div className="">
     <h2 className='title-2'>Letter dencity</h2>
     {letters.length !== 0 && text !== '' ? <div><div className="letters-box">
@@ -26,7 +25,6 @@ function LetterDencity() {
       } else setSliceNumbers(sorted.length)
       
       setShow(prev => !prev)
-      
     }}>{show ? 'Hide' : 'See more'}</button>}
     </div>
     : <p className='no-letters'>No letters found. Start typing to see letter dencity</p>}

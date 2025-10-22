@@ -40,6 +40,7 @@ function ContextProvider({children}) {
   function characterCount(text) {
     if (text === '') {
       setCharacters(0)
+      
     }
     if (excludeSpaces) {
       const without = text.match(/\S/g)
@@ -61,7 +62,10 @@ function ContextProvider({children}) {
         return el.toUpperCase()
       }))
       setLetters(Array.from(arrletters))
-    } else setShow(false)
+    } else {
+      setShow(false)
+      setSliceNumbers(5)
+    }
     
   }
   function wordLimit(text, limit) {
